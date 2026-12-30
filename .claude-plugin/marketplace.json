@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "app-asset-studio",
+  "description": "App Asset Studio for coding agents: produce localized App Store screenshots and creatives from an app's repo.",
+  "owner": { "name": "Carl Franzon" },
+  "plugins": [
+    {
+      "name": "app-asset-studio",
+      "description": "The App Asset Studio skill and MCP server: create, fill, check and render App Store Campaigns from any app repo.",
+      "source": "./plugins/app-asset-studio",
+      "category": "productivity"
+    }
+  ]
+}
