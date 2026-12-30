@@ -77,4 +77,4 @@ In your app's repo, ask for what you want:
 
 ## This repository
 
-The files here are copied from the App Asset Studio codebase at each release, so changes made here are overwritten. Open an issue to report a problem or suggest something. MIT licensed; App Asset Studio itself is a separate, hosted service.
+The files here are copied from the App Asset Studio codebase at each release, so changes made here are overwritten. Open an issue to report a problem or suggest something. MIT licensed, except the App Asset Studio name and icon. App Asset Studio itself is a separate, hosted service.

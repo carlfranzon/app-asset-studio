@@ -1,11 +1,12 @@
 {
   "name": "app-asset-studio",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Make an app's localized App Store screenshots and creatives in App Asset Studio from its own repo: the agent skill plus the app-asset-studio MCP server.",
   "author": { "name": "Carl Franzon" },
   "repository": "https://github.com/carlfranzon/app-asset-studio",
   "homepage": "https://as-studio.franzonlabs.se",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://as-studio.franzonlabs.se/privacy",
   "keywords": ["app-store", "screenshots", "ios", "macos", "localization", "mcp"],
   "userConfig": {
